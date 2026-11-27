@@ -1,6 +1,6 @@
 local a=game:GetService("StarterGui")
 setclipboard("https://discord.gg/J7pMsVnHCZ")
-a:SetCore("SendNotification",{Title="!",Text="join the discord server (if you want to idgaf)",Duration=7})
+a:SetCore("SendNotification",{Title="!",Text="join the discord server (if you want to idgaf)",Duration=6})
 local b=game:GetService("Players")
 local c=game:GetService("RunService")
 local d=game:GetService("UserInputService")
